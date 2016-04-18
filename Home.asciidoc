@@ -2,16 +2,18 @@
 
 We provide two setup files, one for the eclipse installation (the 'product') and one for the cobigen-devolopment (the 'project'). 
 
-To install the Cobiclipse IDE follow the steps provided in this wiki: 
+To install the OASP4J IDE follow the steps provided in this wiki: 
 
-. Download the eclipse installer https://eclipse.org/downloads/[from the eclipse page]
+. Download the content of https://github.com/themetalone/oomph-server/tree/master/Setup%20Task%20Repositories[Setup Task Repositories] into a folder on your disk (i.e. Downloads)
+. Download the eclipse installer https://eclipse.org/downloads/[from the eclipse page] into the same directory as the Setup Task Repositories
 . Start the eclipse installer and choose the 'advanced mode' from the menu in the upper right corner
-. The installer will you ask if you want to keep it in a permanent place. This is optional. If you want to use the installer for several eclipse installations you can chose 'yes'. Otherwise chose 'no'.
+.. The installer will ask you (now and everytime it restarts) if you want to keep it in a permanent place. This is optional. If you want to use the installer for several eclipse installations you can chose 'yes'. Otherwise chose 'no'.
 . Use the green plus sign right above the product catalogue to add the product file (+OASP4J.setup+)
-. Choose the version (Mars if you want to provide your own JRE, corpMars if you can use the corporate JRE) and click next
+. Chose the OASP4J from the tree view and click next
 .. The selected JRE is used for the installer only
-. If you want to start developing Cobigen add the project file analogous here and select it. At the moment we only support the master branch. Click next
-. +OASP4J.setup+ uses customized setup tasks. The installer needs to include them now. The repositories of the setup tasks need to be downloaded https://github.com/themetalone/oomph-server/tree/master/Setup%20Task%20Repositories[here] into the installers execution folder (i.e. your downloads folder). The installer will then install the missing tasks as well as updating his other plugins. 
+.. If your pc already has a +p2+ pool you can select it. This is optional.
+. The next page shows projects you can check out. This is NOT needed for the GSE Project. Click next
+. +OASP4J.setup+ uses customized setup tasks. The installer will now install missing plugins and update it's other plugins.
 . Check 'Show all variables' and fill the blanks. Click next
 . You should see now a list of all tasks that will be executed. You can unselect any task you do not need (if you already downloaded own programm archives)
 . The installer will now start to perform the tasks.
