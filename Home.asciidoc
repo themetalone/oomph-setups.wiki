@@ -19,3 +19,6 @@ To install the OASP4J IDE follow the steps provided in this wiki:
 . You should see now a list of all tasks that will be executed. You can unselect any task you do not need (if you already downloaded own programm archives)
 . The installer will now start to perform the tasks.
 . The installation process can take a while, especially if you do not use an already existing p2 pool. 
+.. Uncheck the 'Launch automatically'
+.. Make some coffe
+
