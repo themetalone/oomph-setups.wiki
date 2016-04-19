@@ -1,7 +1,9 @@
 = Using the Setup files =
 
 To install the OASP4J IDE follow this steps: 
+
 Short:
+
 . Download Eclipse Installer and from this repo: OASP4J.setup and the content of +Setup Task Repositories+
 . Locate the zip files in the same directory as the installer
 . Start the installer and add the setup file.
@@ -9,6 +11,7 @@ Short:
 . Start the installation process
 
 In all details:
+
 . Download the content of https://github.com/themetalone/oomph-server/tree/master/Setup%20Task%20Repositories[Setup Task Repositories] into a folder on your disk (i.e. Downloads)
 . Download the eclipse installer https://eclipse.org/downloads/[from the eclipse page] into the same directory as the Setup Task Repositories
 . Start the eclipse installer and choose the 'advanced mode' from the menu in the upper right corner
