@@ -1,8 +1,7 @@
 = Using the Setup files =
 
-We provide two setup files, one for the eclipse installation (the 'product') and one for the cobigen-devolopment (the 'project'). 
-
-To install the OASP4J IDE follow the steps provided in this wiki: 
+To install the OASP4J IDE follow this steps: 
+We tried to make this instruction as detailed as possible.
 
 . Download the content of https://github.com/themetalone/oomph-server/tree/master/Setup%20Task%20Repositories[Setup Task Repositories] into a folder on your disk (i.e. Downloads)
 . Download the eclipse installer https://eclipse.org/downloads/[from the eclipse page] into the same directory as the Setup Task Repositories
@@ -22,3 +21,16 @@ To install the OASP4J IDE follow the steps provided in this wiki:
 .. Uncheck the 'Launch automatically'
 .. Make some coffe
 
+After the installation:
+. Start the IDE with the newly created eclipse-*.bat script in your installation root
+. Check if all required packages are downloaded in +software+
+.. ant
+.. eclipse
+.. elasticsearch
+.. java
+.. logstash
+.. maven
+.. tomcat
+.. If one is missing:
+... Inside Eclipse:Help>Perform Setup Tasks
+... Chose only those tasks that are missing
