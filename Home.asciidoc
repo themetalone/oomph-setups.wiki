@@ -14,7 +14,7 @@ We tried to make this instruction as detailed as possible.
 . The next page shows projects you can check out. This is NOT needed for the GSE Project. Click next
 . +OASP4J.setup+ uses customized setup tasks. The installer will now install missing plugins and update it's other plugins. Click finish.
 .. The installer will ask you to accept licences and add unsigned content. In order to perform this installation you should do so.
-. Fill the blanks. Click next
+. Fill the blanks. Chose a JDK for +JRE1.7 Location+. Click next
 . You should see now a list of all tasks that will be executed. You can unselect any task you do not need (if you already downloaded own programm archives)
 . The installer will now start to perform the tasks.
 . The installation process can take a while, especially if you do not use an already existing p2 pool. 
