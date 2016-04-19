@@ -31,6 +31,7 @@ In all details:
 .. Make some coffe
 
 After the installation:
+
 . Start the IDE with the newly created eclipse-*.bat script in your installation root
 . Check if all required packages are downloaded in +software+
 .. ant
