@@ -18,6 +18,7 @@ In all details:
 .. The installer will ask you (now and everytime it restarts) if you want to keep it in a permanent place. This is optional. If you want to use the installer for several eclipse installations you can chose 'yes'. Otherwise chose 'no'.
 . Use the green plus sign right above the product catalogue to add the product file (+OASP4J.setup+)
 . Chose the OASP4J from the tree view and click next
+.. Currently we only support windows for this automatic installation. 
 .. The selected JRE is used for the installer only
 .. If your pc already has a +p2+ pool you can select it. This is optional.
 . The next page shows projects you can check out. This is NOT needed for the GSE Project. Click next
@@ -28,9 +29,10 @@ In all details:
 . The installer will now start to perform the tasks.
 . The installation process can take a while, especially if you do not use an already existing p2 pool. 
 .. Select ./software/nodejs as installation location in the nodejs installer 
-.. Select ./software/python as installation location in the pythin installer
+.. Select ./software/python as installation location in the python installer. Unselect the addtional editors
 .. Uncheck the 'Launch automatically'
-.. Make some coffe
+.. Make some coffe. Depending on the eclipse plugin repositories this installation may take up to one hour. 
+. At the end of the installation process the +install.log+ will open to show you if all additional files have been correctly downloaded and placed. Close the log for the installer to perform the final step (creating the workspace and your eclipse startup script)
 
 After the installation:
 
