@@ -1,39 +1,47 @@
 = Using the Setup files =
 
-To install the OASP4J IDE follow this steps: 
+To install the OASP4J IDE follow this steps:
 
 Short:
 
-. Download Eclipse Installer and from this repo: OASP4J.setup and the content of +Setup Task Repositories+
-. Locate the zip files in the same directory as the installer
-. Start the installer and add the setup file.
+. **IF** you have the Eclipse Installer installed in a permanent location, then
+.. insert +-Doomph.redirection.oasp=index:/redirectable.products.setup->https://raw.githubusercontent.com/themetalone/oomph-setups/master/setups/com.github.products.oasp4j.setup
++ at the end of the installers ini file (namely 'eclipse-inst.ini')
+.. inside the installers 'Advanced mode' click on 'Select Catalogue' (the folder on the upper right of the window) and tick 'OASP4J'
+. **ELSE**
+.. download the Eclipse Installer and from this repo: **OASP4J.setup** or **OASP4JwCobigen.setup** (both located in this repos +/setups/. The **OASP4JwCobigen.setup** should only be used if you have access to the Capgemini's internal network)
+.. Start the installer and add the setup file.
 . Chose a JDK for +JRE1.7 Location+
 . Start the installation process
 
 In all details:
 
-. Download the content of https://github.com/themetalone/oomph-server/tree/master/Setup%20Task%20Repositories[Setup Task Repositories] into a folder on your disk (i.e. Downloads)
-. Download the eclipse installer https://eclipse.org/downloads/[from the eclipse page] into the same directory as the Setup Task Repositories
-. Start the eclipse installer and choose the 'advanced mode' from the menu in the upper right corner
-.. The installer will ask you (now and everytime it restarts) if you want to keep it in a permanent place. This is optional. If you want to use the installer for several eclipse installations you can chose 'yes'. Otherwise chose 'no'.
-. Use the green plus sign right above the product catalogue to add the product file (+OASP4J.setup+)
-. Chose the OASP4J from the tree view and click next
-.. Currently we only support windows for this automatic installation. 
+. Download the eclipse installer https://eclipse.org/downloads/[from the eclipse page]
+. **IF** you want to keep the installer for further Eclipse installations
+.. Start the Eclipse Installer, click on the menue (upper right corner) and choose the 'Advanced Mode'
+.. The installer asks you if you want to keep it in a permanent location. Choose such a location and click on 'Ok'. You can close the installer now.
+. **IF** you have the Eclipse Installer in a permanent location
+.. insert +-Doomph.redirection.oasp=index:/redirectable.products.setup->https://raw.githubusercontent.com/themetalone/oomph-setups/master/setups/com.github.products.oasp4j.setup
++ at the end of the installers ini file (namely 'eclipse-inst.ini')
+.. inside the installers 'Advanced mode' click on 'Select Catalogue' (the folder on the upper right of the window) and tick 'OASP4J'
+. **ELSE**
+.. download from this repo: **OASP4J.setup** or **OASP4JwCobigen.setup** (both located in this repos +/setups/. The **OASP4JwCobigen.setup** should only be used if you have access to the Capgemini's internal network)
+.. run the Eclipse Installer and enter the 'Advanced Mode'. Use the green plus sign right above the product catalogue to add the setup file
+. Chose the OASP4J from the tree view, select the Eclipse version and click next
+.. Neon is still in testing
+.. Currently we only support windows for this automatic installation.
 .. The selected JRE is used for the installer only
-.. If your pc already has a +p2+ pool you can select it. This is optional.
-. The next page shows projects you can check out. This is NOT needed for the GSE Project. Click next
-. +OASP4J.setup+ uses customized setup tasks. The installer will now install missing plugins and update it's other plugins. Click finish.
+.. If your pc already has a +p2+ pool you can select it. This is optional and may save time.
+. The next page shows projects you can check out. This is optional. Click next
+. The setup files uses customized setup tasks. The installer will now install missing plugins and update it's other plugins. Click finish.
 .. The installer will ask you to accept licences and add unsigned content. In order to perform this installation you should do so.
 . Fill the blanks. Chose a JDK for +JRE1.7 Location+. Click next
 .. Note: If you install a 64bit version of eclipse the JDK needs also to be 64 bit. The same goes for 32bit installations.
-. You should see now a list of all tasks that will be executed. You can unselect any task you do not need (if you already downloaded own programm archives)
+. You should see now a list of all tasks that will be executed. You can unselect any task you do not need (e.g. if you already downloaded own programm archives)
 . The installer will now start to perform the tasks.
-. The installation process can take a while, especially if you do not use an already existing p2 pool. 
-.. Select ./software/nodejs as installation location in the nodejs installer 
-.. Select ./software/python as installation location in the python installer. Unselect the addtional editors
+. The installation process can take a while, especially if you do not use an already existing p2 pool.
 .. Uncheck the 'Launch automatically'
-.. Make some coffe. Depending on the eclipse plugin repositories this installation may take up to one hour. 
-. At the end of the installation process the +install.log+ will open to show you if all additional files have been correctly downloaded and placed. Close the log for the installer to perform the final step (creating the workspace and your eclipse startup script)
+.. Make some coffe. Depending on the eclipse plugin repositories and your bandwidth this installation may take up to one hour.
 
 After the installation:
 
